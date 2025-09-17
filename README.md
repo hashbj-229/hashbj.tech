@@ -10,7 +10,7 @@ Notre plateforme est construite sur des technologies web modernes comme la Web C
 
 ## Caractéristiques Clés
 Analyseur de Hashs Intelligent
-Notre moteur de détection sophistiqué utilise des patterns regex et un scoring bayésien pour identifier avec une grande précision plus de 100 formats de hashs. Ce système intelligent combine l'efficacité des expressions régulières avec une approche probabiliste pour minimiser les faux positifs et gérer les ambiguïtés.
+Notre moteur de détection sophistiqué utilise des patterns regex et un scoring bayésien pour identifier avec une grande précision plus de 12 formats de hashs. Ce système intelligent combine l'efficacité des expressions régulières avec une approche probabiliste pour minimiser les faux positifs et gérer les ambiguïtés.
 
 - HashTool - Générateur Cryptographique
 Un outil robuste pour générer des hashs à partir de chaînes de texte, avec la possibilité de choisir parmi des formats de sortie multiples (hex, base64, binaire). L'implémentation est optimisée par des opérations bitwise natives et est conforme aux spécifications RFC des algorithmes supportés.
